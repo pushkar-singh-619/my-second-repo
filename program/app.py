@@ -11,7 +11,7 @@ print("Sending requst to API...")
 try:
     response= client.chat.completions.create(
         model="mistralai/devstral-2512:free",
-        messages=[{"role":"user","content":"Write ten lines about python."}]
+        messages=[{"role":"user","content":"who is smarter you or chatgpt?"}]
     )
 
     content = response.choices[0].message.content
